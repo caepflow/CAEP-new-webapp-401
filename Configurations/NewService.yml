@@ -1,0 +1,42 @@
+id: ff7fa353-ae7b-489d-94f3-b4a7df75659d
+type: service
+interactions:
+- targetId: 5dd32d03-4223-402b-bdb5-2b9a0700f265
+  type: database
+  level: container
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    f4eba468-7a9c-40b7-bfaa-870d8092e0dc:
+      x: 420
+      y: 331.5
+    adb9e300-48e9-4c81-9ad5-f58d19c00078:
+      x: 252
+      y: 422
+    322cc423-348d-4d95-ba0a-1b718710251d:
+      x: 420
+      y: 419.5
+- namespace: c4modeler
+  name: boundary
+  value:
+    x: 421.5
+    y: 251.5
+    width: 843
+    height: 503
+target:
+  framework: net
+  version: 9
+generationMode: default
+name: NewService
+description: Backend Microservice .NET
+namespace: Ca.CaepFlow.Service
+data:
+  orm: EntityFrameworkCore
+children:
+- id: 61de1418-7e3a-4f33-a244-507a04cac610
+  type: controller
+- id: a12531b1-60f6-44d0-8453-ab08d10db9d8
+  type: contracts
+- id: 0f5dcdc2-85bd-4019-b6f7-1310025d2757
+  type: data
