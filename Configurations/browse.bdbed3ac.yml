@@ -1,11 +1,13 @@
 id: 7312d53d-971d-4164-9c15-99f59652eb1d
 type: state
 annotations:
-- namespace: c4modeler
-  name: position
-  value:
-    2ed0dcc3-884a-4bc1-8c64-a5d3c3686ad4:
-      x: 87.5
-      y: 175
+  - namespace: c4modeler
+    name: position
+    value:
+      2ed0dcc3-884a-4bc1-8c64-a5d3c3686ad4:
+        x: 87.5
+        y: 175
 name: browse
-description: Description for new-state
+description: Browse Users
+template: empty
+datasource: users
